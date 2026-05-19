@@ -1,0 +1,7 @@
+.card-producto img {
+  width: 200px;   /* ancho fijo */
+  height: 200px;  /* alto fijo */
+  object-fit: cover; /* recorta la imagen manteniendo proporción */
+  display: block;
+  margin: 0 auto;
+}
